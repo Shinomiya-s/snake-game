@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>贪吃蛇</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-container">
+        <div id="score-display">
+          <span id="score-text">分数: 0</span>
+          <span id="high-score-text">最高分: 0</span>
+        </div>
+        <div id="canvas-wrapper">
+          <canvas id="game-canvas"></canvas>
+          <div id="overlay">
+            <div id="overlay-title">贪吃蛇</div>
+            <div id="overlay-subtitle">按空格键或点击开始</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
